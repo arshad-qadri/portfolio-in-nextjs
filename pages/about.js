@@ -182,7 +182,7 @@ const About = () => {
                       <h5>BIO</h5>
 
                       <p>
-                        I'm Arshad Qadri, a dedicated Frontend Developer with 5 years of
+                        I&apos;m Arshad Qadri, a dedicated Frontend Developer with 5 years of
                         experience and a BCA degree from Shivaji University, Kolhapur
                         (2020). I specialize in building fast, responsive, and SEO-friendly
                         web applications using React.js, Next.js, JavaScript, and
