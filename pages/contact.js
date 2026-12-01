@@ -71,40 +71,40 @@ const Contact = () => {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebPage",
-              name: "Contact Arshad Qadri",
-              url: `${domain}/contact`,
-              description:
-                "Get in touch with Arshad Qadri for freelance frontend development projects or job opportunities.",
-              inLanguage: "en",
-              author: {
-                "@type": "Person",
-                name: "Arshad Qadri",
-              },
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
+              "@graph": [
                 {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: domain,
+                  "@type": "Person",
+                  "@id": `${domain}/#person`,
+                  name: "Arshad Qadri",
+                  url: domain,
+                  email: "arshadqadri321@gmail.com",
+                  telephone: "+918007330423",
+                  contactPoint: {
+                    "@type": "ContactPoint",
+                    contactType: "Professional Inquiries",
+                    email: "arshadqadri321@gmail.com",
+                    telephone: "+918007330423",
+                    availableLanguage: ["English", "Hindi", "Urdu"]
+                  }
                 },
                 {
-                  "@type": "ListItem",
-                  position: 3,
-                  name: "Contact",
-                  item: `${domain}/contact`,
-                },
-              ],
-            }),
+                  "@type": "ContactPage",
+                  "@id": `${domain}/contact#webpage`,
+                  url: `${domain}/contact`,
+                  name: "Contact Arshad Qadri",
+                  description:
+                    "Contact Arshad Qadri for React.js, Next.js frontend development projects, freelance work, and professional opportunities.",
+                  inLanguage: "en",
+                  mainEntity: {
+                    "@id": `${domain}/#person`
+                  },
+                  isPartOf: {
+                    "@type": "WebSite",
+                    "@id": `${domain}/#website`
+                  }
+                }
+              ]
+            })
           }}
         />
       </Head>

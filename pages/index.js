@@ -74,19 +74,66 @@ export default function Home() {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebPage",
-              name: "Arshad Qadri | Frontend Developer Portfolio",
-              url: domain,
-              description:
-                "Welcome to the official portfolio of Arshad Qadri — a frontend developer experienced in React.js, Next.js, and modern web technologies.",
-              inLanguage: "en",
-              author: {
-                "@type": "Person",
-                name: "Arshad Qadri",
-              },
-            }),
+              "@graph": [
+                {
+                  "@type": "Person",
+                  "@id": "https://www.arshadqadri.site/#person",
+                  "name": "Arshad Qadri",
+                  "url": "https://www.arshadqadri.site/",
+                  "jobTitle": "Frontend Developer",
+                  "description":
+                    "Arshad Qadri is a frontend developer specializing in React.js, Next.js, JavaScript, and modern web technologies.",
+                  "sameAs": [
+                    "https://www.linkedin.com/in/arshad-qadri/",
+                    "https://www.instagram.com/arshadraza.01/",
+                    "https://github.com/arshad-qadri",
+                    "https://www.facebook.com/arshad.qadri.355"
+                  ],
+                  "knowsAbout": [
+                    "React.js",
+                    "Next.js",
+                    "JavaScript",
+                    "TypeScript",
+                    "Redux",
+                    "Frontend Development",
+                    "Web Development"
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://www.arshadqadri.site/#website",
+                  "url": "https://www.arshadqadri.site/",
+                  "name": "Arshad Qadri Portfolio",
+                  "description":
+                    "Official portfolio website of Arshad Qadri, a frontend developer specializing in React.js and Next.js.",
+                  "inLanguage": "en",
+                  "publisher": {
+                    "@id": "https://www.arshadqadri.site/#person"
+                  }
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://www.arshadqadri.site/#webpage",
+                  "url": "https://www.arshadqadri.site/",
+                  "name": "Arshad Qadri | React & Next.js Developer Portfolio",
+                  "description":
+                    "Explore the portfolio of Arshad Qadri, a frontend developer specializing in React.js, Next.js, JavaScript, and modern web technologies.",
+                  "isPartOf": {
+                    "@id": "https://www.arshadqadri.site/#website"
+                  },
+                  "about": {
+                    "@id": "https://www.arshadqadri.site/#person"
+                  },
+                  "mainEntity": {
+                    "@id": "https://www.arshadqadri.site/#person"
+                  },
+                  "inLanguage": "en"
+                }
+              ]
+            })
           }}
         />
+
       </Head>
 
       {!load ? (

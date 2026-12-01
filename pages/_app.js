@@ -24,7 +24,7 @@ function MyApp({ Component, pageProps }) {
         <meta name="author" content="Arshad Qadri" />
 
         {/* JSON-LD Structured Data (Schemas) */}
-        {(router.asPath === "/" || router.asPath === "/about") && (
+        {/* {(router.asPath === "/" || router.asPath === "/about") && (
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
@@ -101,7 +101,7 @@ function MyApp({ Component, pageProps }) {
               }),
             }}
           />
-        )}
+        )} */}
       </Head>
 
       <Layouts>

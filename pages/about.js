@@ -13,26 +13,31 @@ const About = () => {
   }, []);
   const jobs = [
     {
-      workshop: "7Seasol",
-      designation: "Front-End Developer",
-      text: "August 2021 to February 2022 (7 months)\nWorked as a React and Front-End Developer, responsible for building responsive UIs and maintaining web applications using modern front-end technologies like React and Nextjs",
+      workshop: "Modern Agile Technologies",
+      designation: "Frontend Engineer",
+      text: "January 2026 to Present\nCurrently working on frontend development, building modern web applications using React.js, Next.js, JavaScript, and TypeScript.",
     },
     {
-      workshop: "Explarity Solution Pvt Ltd",
-      designation: "Front-End Developer",
-      text: "March 2022 to August 2024 (2 years 6 months)\nHandled complete project development from scratch to production. Integrated RESTful APIs, implemented complex functionalities, and optimized the application for SEO. Worked extensively with React.js & Next.js and other modern tools.",
+      workshop: "Neosoft Technologies",
+      designation: "Software Engineer",
+      text: "February 2025 to August 2025\nWorked on frontend development, building scalable applications and improving UI/UX using modern web technologies.",
     },
     {
       workshop: "Technizoit",
       designation: "Fullstack Developer",
-      text: "September 2024 to October 2024 (2 months)\nWorked as a Fullstack Developer using React.js for frontend and Node.js with Express for backend. Handled databases like MongoDB and MySQL.",
+      text: "September 2024 to October 2024 (2 months)\nWorked with React.js for frontend development and Node.js, Express.js, MongoDB, and MySQL for backend development.",
     },
     {
-      workshop: "Neosoft",
-      designation: "Software Engineer",
-      text: "Currently working as a React Developer, focusing on building scalable front-end applications and improving UI/UX performance using modern web technologies.",
+      workshop: "Explarity Solution Pvt Ltd",
+      designation: "Front-End Developer",
+      text: "March 2022 to August 2024 (2 years 6 months)\nHandled complete project development from scratch to production. Integrated RESTful APIs, implemented complex functionalities, and optimized applications for SEO using React.js and Next.js.",
     },
-  ].reverse();
+    {
+      workshop: "7Seasol",
+      designation: "Front-End Developer",
+      text: "August 2021 to February 2022 (7 months)\nWorked on React.js and frontend development, building responsive user interfaces and maintaining web applications.",
+    },
+  ]
 
   const myLoader = ({ src }) => {
     return `${src}`;
@@ -51,7 +56,7 @@ const About = () => {
         {/* <!-- Meta Description --> */}
         <meta
           name="description"
-          content="I'm Arshad Qadri, a frontend developer specializing in React.js and Next.js. Learn more about my journey, education, skills, and development experience."
+          content="I'm Arshad Qadri, a Frontend Developer with 5 years of experience in React.js, Next.js, JavaScript, and TypeScript. Explore my professional journey, skills, education, and work experience."
         />
         <meta
           name="keywords"
@@ -59,7 +64,7 @@ const About = () => {
         />
         {/* <!-- Open Graph --> */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content={`${domain}/about` }/>
+        <meta property="og:url" content={`${domain}/about`} />
         <meta
           property="og:title"
           content="About Arshad Qadri | React Developer in Pune"
@@ -94,40 +99,57 @@ const About = () => {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebPage",
-              name: "About Arshad Qadri",
-              url: `${domain}/about`,
-              description:
-                "Learn more about Arshad Qadri, a frontend developer with 3.8 years of experience specializing in React and Next.js.",
-              inLanguage: "en",
-              author: {
-                "@type": "Person",
-                name: "Arshad Qadri",
-              },
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
+              "@graph": [
                 {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: domain,
+                  "@type": "Person",
+                  "@id": `${domain}/#person`,
+                  name: "Arshad Qadri",
+                  url: domain,
+                  image: `${domain}/assets/img/profile2.jfif`,
+                  jobTitle: "Frontend Engineer",
+                  description:
+                    "Arshad Qadri is a Frontend Engineer specializing in React.js, Next.js, JavaScript, and TypeScript, with 5 years of experience.",
+                  worksFor: {
+                    "@type": "Organization",
+                    name: "Modern Agile Technologies"
+                  },
+                  alumniOf: {
+                    "@type": "CollegeOrUniversity",
+                    name: "Shivaji University, Kolhapur"
+                  },
+                  knowsAbout: [
+                    "React.js",
+                    "Next.js",
+                    "JavaScript",
+                    "TypeScript",
+                    "Redux",
+                    "HTML",
+                    "CSS",
+                    "Tailwind CSS",
+                    "Node.js"
+                  ],
+                  sameAs: [
+                    "https://www.linkedin.com/in/arshad-qadri/",
+                    "https://github.com/arshadqadri"
+                  ]
                 },
                 {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "About",
-                  item: `${domain}/about`,
-                },
-              ],
-            }),
+                  "@type": "AboutPage",
+                  "@id": `${domain}/about#webpage`,
+                  url: `${domain}/about`,
+                  name: "About Arshad Qadri",
+                  description:
+                    "Learn about Arshad Qadri, his professional experience, skills, and background as a Frontend Engineer.",
+                  mainEntity: {
+                    "@id": `${domain}/#person`
+                  },
+                  isPartOf: {
+                    "@type": "WebSite",
+                    "@id": `${domain}/#website`
+                  }
+                }
+              ]
+            })
           }}
         />
       </Head>
@@ -160,19 +182,16 @@ const About = () => {
                       <h5>BIO</h5>
 
                       <p>
-                        I&rsquo;m Arshad Qadri, a dedicated React developer with
-                        over 3.8 years of experience and a BCA degree from
-                        Shivaji University, Kolhapur (2020). I specialize in
-                        building fast, responsive, and SEO-friendly web
-                        applications using React.js, Next.js, JavaScript, and
-                        TypeScript. My skill set includes HTML, CSS, Bootstrap,
-                        Tailwind CSS, Chakra UI, and Reactstrap for UI
-                        development, along with Redux for efficient state
-                        management. I also have backend experience using
-                        Node.js, Express, and working with databases like
-                        MongoDB and MySQL. Passionate about clean code,
-                        performance, and user experience, I enjoy contributing
-                        to modern web projects that solve real-world problems.
+                        I'm Arshad Qadri, a dedicated Frontend Developer with 5 years of
+                        experience and a BCA degree from Shivaji University, Kolhapur
+                        (2020). I specialize in building fast, responsive, and SEO-friendly
+                        web applications using React.js, Next.js, JavaScript, and
+                        TypeScript. My skill set includes HTML, CSS, Bootstrap, Tailwind
+                        CSS, Chakra UI, and Reactstrap for UI development, along with
+                        Redux for efficient state management. I also have backend
+                        experience using Node.js, Express.js, and databases like MongoDB
+                        and MySQL. Currently, I am working at Modern Agile Technologies
+                        as a Frontend Engineer.
                       </p>
 
                       <p>
