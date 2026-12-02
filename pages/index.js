@@ -18,56 +18,49 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        {/* <!-- Meta Title --> */}
-        <title>Arshad Qadri | React & Next.js Developer Portfolio</title>
 
-        {/* <!-- Meta Title --> */}
-        <meta
-          name="title"
-          content="Arshad Qadri | React & Next.js Developer Portfolio"
-        />
-        {/* <!-- Meta Description --> */}
+      <Head>
+        <title>
+          Arshad Qadri | Software Engineer & React.js Developer Portfolio
+        </title>
+
         <meta
           name="description"
-          content="Hi, I'm Arshad Qadri — a passionate React and Next.js developer with 3.8 years of experience in building fast, responsive web applications. Check out my portfolio!"
-        />
-        <meta
-          name="keywords"
-          content="Arshad Qadri, React Developer, Frontend Developer, Next.js Developer, JavaScript Developer, Web Developer India, Portfolio, Pune Developer, UI Developer"
+          content="Arshad Qadri is a Software Engineer and Frontend Developer specializing in React.js, Next.js, JavaScript, and TypeScript, with 5 years of professional experience. Explore his projects, skills, and portfolio."
         />
 
-        {/* <!-- Open Graph --> */}
+        <meta
+          name="keywords"
+          content="Arshad Qadri, Arshad Qadri Portfolio, Arshad Qadri Software Engineer, Arshad Qadri React Developer, React.js Developer, Next.js Developer, Frontend Developer India, Software Engineer Maharashtra, React Developer Sangli, React Developer Pune, React Developer Mumbai, JavaScript Developer, TypeScript Developer, Hire Arshad Qadri"
+        />
+
+        <meta name="author" content="Arshad Qadri" />
+
+        <meta name="robots" content="index, follow" />
+
         <meta property="og:type" content="website" />
-        <meta property="og:url" content={`${domain}`} />
+        <meta property="og:url" content={domain} />
         <meta
           property="og:title"
-          content="Arshad Qadri | Frontend Developer Portfolio"
+          content="Arshad Qadri | Software Engineer & React.js Developer"
         />
         <meta
           property="og:description"
-          content="Experienced React.js and Next.js developer. Explore Arshad Qadri’s portfolio and skills."
+          content="Explore Arshad Qadri's portfolio, professional experience, and projects in React.js, Next.js, JavaScript, and TypeScript."
         />
-        <meta
-          property="og:image"
-          content={`${domain}/profile.jpg`}
-        />
+        <meta property="og:image" content={`${domain}/profile.jpg`} />
 
-        {/* <!-- Twitter Card --> */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content={domain} />
         <meta
           name="twitter:title"
-          content="Arshad Qadri | Frontend Developer Portfolio"
+          content="Arshad Qadri | Software Engineer & React.js Developer"
         />
         <meta
           name="twitter:description"
-          content="Experienced React.js and Next.js developer. Explore Arshad Qadri’s portfolio and skills."
+          content="Explore Arshad Qadri's portfolio, professional experience, and frontend development projects."
         />
-        <meta
-          name="twitter:image"
-          content={`${domain}/profile.jpg`}
-        />
+        <meta name="twitter:image" content={`${domain}/profile.jpg`} />
 
         <script
           type="application/ld+json"
@@ -77,65 +70,73 @@ export default function Home() {
               "@graph": [
                 {
                   "@type": "Person",
-                  "@id": "https://www.arshadqadri.site/#person",
-                  "name": "Arshad Qadri",
-                  "url": "https://www.arshadqadri.site/",
-                  "jobTitle": "Frontend Developer",
-                  "description":
-                    "Arshad Qadri is a frontend developer specializing in React.js, Next.js, JavaScript, and modern web technologies.",
-                  "sameAs": [
-                    "https://www.linkedin.com/in/arshad-qadri/",
-                    "https://www.instagram.com/arshadraza.01/",
-                    "https://github.com/arshad-qadri",
-                    "https://www.facebook.com/arshad.qadri.355"
-                  ],
-                  "knowsAbout": [
+                  "@id": `${domain}/#person`,
+                  name: "Arshad Qadri",
+                  url: domain,
+                  image: `${domain}/assets/img/profile2.jfif`,
+                  jobTitle: "Frontend Engineer",
+                  description:
+                    "Arshad Qadri is a Software Engineer and Frontend Engineer specializing in React.js, Next.js, JavaScript, and TypeScript.",
+                  worksFor: {
+                    "@type": "Organization",
+                    name: "Modern Agile Technologies"
+                  },
+                  knowsAbout: [
                     "React.js",
                     "Next.js",
                     "JavaScript",
                     "TypeScript",
                     "Redux",
+                    "RTK Query",
+                    "Node.js",
+                    "Express.js",
+                    "MongoDB",
+                    "MySQL",
                     "Frontend Development",
                     "Web Development"
+                  ],
+                  sameAs: [
+                    "https://www.linkedin.com/in/arshad-qadri/",
+                    "https://www.instagram.com/arshadraza.01/",
+                    "https://github.com/arshad-qadri",
+                    "https://www.facebook.com/arshad.qadri.355"
                   ]
                 },
                 {
                   "@type": "WebSite",
-                  "@id": "https://www.arshadqadri.site/#website",
-                  "url": "https://www.arshadqadri.site/",
-                  "name": "Arshad Qadri Portfolio",
-                  "description":
-                    "Official portfolio website of Arshad Qadri, a frontend developer specializing in React.js and Next.js.",
-                  "inLanguage": "en",
-                  "publisher": {
-                    "@id": "https://www.arshadqadri.site/#person"
+                  "@id": `${domain}/#website`,
+                  url: domain,
+                  name: "Arshad Qadri Portfolio",
+                  description:
+                    "Official portfolio of Arshad Qadri, Software Engineer and React.js and Next.js Developer.",
+                  inLanguage: "en",
+                  publisher: {
+                    "@id": `${domain}/#person`
                   }
                 },
                 {
                   "@type": "WebPage",
-                  "@id": "https://www.arshadqadri.site/#webpage",
-                  "url": "https://www.arshadqadri.site/",
-                  "name": "Arshad Qadri | React & Next.js Developer Portfolio",
-                  "description":
-                    "Explore the portfolio of Arshad Qadri, a frontend developer specializing in React.js, Next.js, JavaScript, and modern web technologies.",
-                  "isPartOf": {
-                    "@id": "https://www.arshadqadri.site/#website"
+                  "@id": `${domain}/#webpage`,
+                  url: domain,
+                  name: "Arshad Qadri | Software Engineer & React.js Developer Portfolio",
+                  description:
+                    "Explore Arshad Qadri's professional portfolio, technical skills, projects, and experience as a Frontend Engineer.",
+                  isPartOf: {
+                    "@id": `${domain}/#website`
                   },
-                  "about": {
-                    "@id": "https://www.arshadqadri.site/#person"
+                  about: {
+                    "@id": `${domain}/#person`
                   },
-                  "mainEntity": {
-                    "@id": "https://www.arshadqadri.site/#person"
+                  mainEntity: {
+                    "@id": `${domain}/#person`
                   },
-                  "inLanguage": "en"
+                  inLanguage: "en"
                 }
               ]
             })
           }}
         />
-
       </Head>
-
       {!load ? (
         <div className="home">
           <Image

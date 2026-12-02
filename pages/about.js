@@ -45,53 +45,50 @@ const About = () => {
   return (
     <>
       <Head>
-        {/* <!-- Meta Title --> */}
-        <title>About Me | Arshad Qadri - Frontend Developer in Mumbai</title>
+        <title>
+          About Arshad Qadri | Software Engineer & React Developer
+        </title>
 
-        {/* <!-- Meta Title --> */}
-        <meta
-          name="title"
-          content="About Me | Arshad Qadri - Frontend Developer in Mumbai"
-        />
-        {/* <!-- Meta Description --> */}
         <meta
           name="description"
-          content="I'm Arshad Qadri, a Frontend Developer with 5 years of experience in React.js, Next.js, JavaScript, and TypeScript. Explore my professional journey, skills, education, and work experience."
+          content="Learn about Arshad Qadri, a Software Engineer and Frontend Developer with 5 years of experience in React.js, Next.js, JavaScript, and TypeScript. Explore his professional experience, skills, and education."
         />
+
         <meta
           name="keywords"
-          content="Arshad Qadri, About Arshad, Frontend Developer Profile, React Developer Experience, Next.js Developer India, Software Engineer, Web Developer Resume"
+          content="About Arshad Qadri, Arshad Qadri Software Engineer, Arshad Qadri React Developer, Frontend Developer, React.js Developer, Next.js Developer, Software Engineer Maharashtra"
         />
-        {/* <!-- Open Graph --> */}
-        <meta property="og:type" content="website" />
+
+        <meta name="author" content="Arshad Qadri" />
+        <meta name="robots" content="index, follow" />
+
+        <meta property="og:type" content="profile" />
         <meta property="og:url" content={`${domain}/about`} />
         <meta
           property="og:title"
-          content="About Arshad Qadri | React Developer in Pune"
+          content="About Arshad Qadri | Software Engineer"
         />
         <meta
           property="og:description"
-          content="Learn about Arshad Qadri’s experience, education, and frontend development journey."
+          content="Explore Arshad Qadri's professional journey, education, and experience in React.js, Next.js, and frontend development."
         />
         <meta
           property="og:image"
-          content={`${domain}/profile.jpg`}
+          content={`${domain}/assets/img/profile2.jfif`}
         />
 
-        {/* <!-- Twitter Card --> */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content={`${domain}/about`} />
         <meta
           name="twitter:title"
-          content="About Arshad Qadri | React Developer in Pune"
+          content="About Arshad Qadri | Software Engineer"
         />
         <meta
           name="twitter:description"
-          content="Learn about Arshad Qadri’s experience, education, and frontend development journey."
+          content="Explore my professional experience, education, and frontend development skills."
         />
         <meta
           name="twitter:image"
-          content={`${domain}/profile.jpg`}
+          content={`${domain}/assets/img/profile2.jfif`}
         />
 
         <script
@@ -99,57 +96,19 @@ const About = () => {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@graph": [
-                {
-                  "@type": "Person",
-                  "@id": `${domain}/#person`,
-                  name: "Arshad Qadri",
-                  url: domain,
-                  image: `${domain}/assets/img/profile2.jfif`,
-                  jobTitle: "Frontend Engineer",
-                  description:
-                    "Arshad Qadri is a Frontend Engineer specializing in React.js, Next.js, JavaScript, and TypeScript, with 5 years of experience.",
-                  worksFor: {
-                    "@type": "Organization",
-                    name: "Modern Agile Technologies"
-                  },
-                  alumniOf: {
-                    "@type": "CollegeOrUniversity",
-                    name: "Shivaji University, Kolhapur"
-                  },
-                  knowsAbout: [
-                    "React.js",
-                    "Next.js",
-                    "JavaScript",
-                    "TypeScript",
-                    "Redux",
-                    "HTML",
-                    "CSS",
-                    "Tailwind CSS",
-                    "Node.js"
-                  ],
-                  sameAs: [
-                    "https://www.linkedin.com/in/arshad-qadri/",
-                    "https://github.com/arshadqadri"
-                  ]
-                },
-                {
-                  "@type": "AboutPage",
-                  "@id": `${domain}/about#webpage`,
-                  url: `${domain}/about`,
-                  name: "About Arshad Qadri",
-                  description:
-                    "Learn about Arshad Qadri, his professional experience, skills, and background as a Frontend Engineer.",
-                  mainEntity: {
-                    "@id": `${domain}/#person`
-                  },
-                  isPartOf: {
-                    "@type": "WebSite",
-                    "@id": `${domain}/#website`
-                  }
-                }
-              ]
-            })
+              "@type": "AboutPage",
+              "@id": `${domain}/about#webpage`,
+              url: `${domain}/about`,
+              name: "About Arshad Qadri",
+              description:
+                "Learn about Arshad Qadri, Software Engineer and Frontend Developer specializing in React.js and Next.js.",
+              mainEntity: {
+                "@id": `${domain}/#person`,
+              },
+              isPartOf: {
+                "@id": `${domain}/#website`,
+              },
+            }),
           }}
         />
       </Head>
