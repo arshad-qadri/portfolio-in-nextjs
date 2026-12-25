@@ -38,7 +38,7 @@ function MyApp({ Component, pageProps }) {
 
         <meta name="author" content="Arshad Qadri" />
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4940964225280914"
-          crossorigin="anonymous"></script>
+          crossOrigin="anonymous"></script>
       </Head>
 
       <Layouts>
