@@ -185,6 +185,18 @@ export default function Home() {
       ) : (
         <Loader />
       )}
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4940964225280914"
+          crossOrigin="anonymous"></script>
+        {/* <!-- First add --> */}
+        <ins className="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-4940964225280914"
+          data-ad-slot="3966704002"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({ });
+        </script>
     </>
   );
 }
