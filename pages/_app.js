@@ -44,17 +44,17 @@ function MyApp({ Component, pageProps }) {
       <Layouts>
         <Component {...pageProps} />
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4940964225280914"
-     crossorigin="anonymous"></script>
-{/* <!-- First add --> */}
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-4940964225280914"
-     data-ad-slot="3966704002"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+          crossOrigin="anonymous"></script>
+        {/* <!-- First add --> */}
+        <ins className="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-4940964225280914"
+          data-ad-slot="3966704002"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({ });
+        </script>
       </Layouts>
     </>
   );
