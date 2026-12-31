@@ -35,7 +35,7 @@ function MyApp({ Component, pageProps }) {
           name="viewport"
           content="width=device-width, initial-scale=1.0"
         />
-
+        <meta name="google-adsense-account" content="ca-pub-4940964225280914"></meta>
         <meta name="author" content="Arshad Qadri" />
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4940964225280914"
           crossOrigin="anonymous"></script>
